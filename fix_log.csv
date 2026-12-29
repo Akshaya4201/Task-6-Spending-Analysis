@@ -1,0 +1,6 @@
+step,rows,fix
+spaces,67,"Removed spaces around values, such as ""Food """
+date_formats,170,Converted dates from three different formats
+date_recovery,67,Recovered dates using mixed date format parsing
+duplicates,5,Removed duplicate expense rows
+missing_amounts,15,Removed rows with missing expense amounts
